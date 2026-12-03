@@ -1,0 +1,31 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# ---- Virtual environments (several GB, recreate with pip) ----
+.venv/
+venv/
+env/
+webapp/.venv/
+
+# ---- Dataset (re-download with: python scripts/download_deepcrack.py) ----
+data/
+
+# ---- Large / regenerable training outputs ----
+results/*/preds/
+results/infer/
+checkpoints/*_t*_f*.pt
+# Keep trained models (checkpoints/*.pt ~28 MB each) and webapp/model/fuzzevi.onnx (~58 MB):
+# both are under GitHub's 100 MB per-file limit. Uncomment to exclude them instead:
+# checkpoints/*.pt
+# webapp/model/*.onnx
+
+# ---- OS / editors ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log

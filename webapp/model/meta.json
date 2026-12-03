@@ -1,0 +1,43 @@
+{
+ "variant": "full",
+ "cfg": {
+  "fuzzy_gate": true,
+  "head": "evidential",
+  "fuzzy_labels": true,
+  "fec": true
+ },
+ "encoder": "resnet18",
+ "epoch": 90,
+ "val": {
+  "F1@0.5": 0.8653,
+  "IoU@0.5": 0.7626,
+  "Precision@0.5": 0.8455,
+  "Recall@0.5": 0.8861,
+  "ODS": 0.866,
+  "ODS_thr": 0.63,
+  "OIS": 0.8561,
+  "mDice_img": 0.8456,
+  "ECE": 0.0029,
+  "Brier": 0.0056,
+  "Unc_AUROC_err": 0.9745,
+  "PixAcc_reject5": 0.9993,
+  "PixAcc_all": 0.9932,
+  "MeanUnc_crack": 0.0718
+ },
+ "test": {
+  "F1@0.5": 0.8276,
+  "IoU@0.5": 0.7059,
+  "Precision@0.5": 0.9186,
+  "Recall@0.5": 0.753,
+  "ODS": 0.8428,
+  "ODS_thr": 0.1,
+  "OIS": 0.8422,
+  "mDice_img": 0.8015,
+  "ECE": 0.0083,
+  "Brier": 0.0116,
+  "Unc_AUROC_err": 0.9039,
+  "PixAcc_reject5": 0.9957,
+  "PixAcc_all": 0.9864,
+  "MeanUnc_crack": 0.078
+ }
+}

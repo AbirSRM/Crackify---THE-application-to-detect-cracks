@@ -1,0 +1,8 @@
+# Install PyTorch FIRST with CUDA 12.8 (required for RTX 50-series / Blackwell, sm_120):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+# then:  pip install -r requirements.txt
+numpy
+opencv-python
+matplotlib
+tqdm
+gradio>=4.0
